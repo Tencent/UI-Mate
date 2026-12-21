@@ -6,6 +6,6 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3000,
-    allowedHosts: ['salesforce-app.app.msh.work'],
+    allowedHosts: ['salesforce-app.example.com'],
   }
 });
