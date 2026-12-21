@@ -6,7 +6,7 @@ export default defineConfig({
   server: {
     port: 0, // Will use random available port
     strictPort: false,
-    allowedHosts: ['asana-app.app.msh.work'],
+    allowedHosts: ['asana-app.example.com'],
     watch: {
       usePolling: true,
       interval: 1000

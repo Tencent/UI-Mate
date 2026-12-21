@@ -378,7 +378,7 @@ typescripts/
 
 ### 开发环境
 ```bash
-cd /Users/moonshot/Projects/workspaces_root/salesforce_mock
+cd /path/to/salesforce_mock
 npm run dev
 ```
 **访问地址**: http://localhost:5173

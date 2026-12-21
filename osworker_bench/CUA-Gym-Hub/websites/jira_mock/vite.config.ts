@@ -517,7 +517,7 @@ export default defineConfig({
   server: {
     port: 0,
     strictPort: false,
-    allowedHosts: ['xira-app.app.msh.work'],
+    allowedHosts: ['xira-app.example.com'],
     watch: {
       usePolling: true,
       interval: 1000
